@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #1d2433;
+  background: #f4f2eb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --ink: #1d2433;
+  --muted: #747c8c;
+  --paper: #fffdf8;
+  --line: #e6e2d8;
+  --navy: #202b45;
+  --coral: #e5684b;
+  --blue: #dce8ef;
+  --yellow: #f3e8b7;
+  --green: #dbe7d4;
+  --pink: #ead8dc;
+  --cream: #f6f1e5;
+}
+
+:root[data-theme='dark'] {
+  --ink: #edf0f7;
+  --muted: #a7afbf;
+  --paper: #20242d;
+  --line: #343947;
+  --navy: #dbe3f5;
+  background: #171920;
+  color: #edf0f7;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { min-width: 320px; min-height: 100%; margin: 0; }
+button, input, select { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+a { color: inherit; }
